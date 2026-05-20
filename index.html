@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Стоковый Фотокаталог</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Стоковые Фотографии</h1>
+        <p>Кликните на изображение, чтобы открыть его на весь экран</p>
+    </header>
+
+    <!-- Сетка каталога -->
+    <main class="gallery-container">
+        
+        <!-- Карточка 1 -->
+        <div class="photo-card" data-full="images2/port10.jpg">
+            <div class="photo-wrapper">
+                <img src="images2/port10.jpg" alt="Столик дамы" loading="lazy">
+            </div>
+            <div class="photo-info">
+                <h3>Столник дамы</h3>
+                <p>Автор: Бессараб Дарья</p>
+            </div>
+        </div>
+
+        <!-- Карточка 2 -->
+        <div class="photo-card" data-full="images2/port12.JPG">
+            <div class="photo-wrapper">
+                <img src="images2/port12.JPG" alt="Портрет" loading="lazy">
+            </div>
+            <div class="photo-info">
+                <h3>Настенька</h3>
+                <p>Автор: Бессараб Дарья</p>
+            </div>
+        </div>
+
+        <!-- Карточка 3 -->
+        <div class="photo-card" data-full="images2/port11.jpg">
+            <div class="photo-wrapper">
+                <img src="images2/port11.jpg" alt="Шахматная доска" loading="lazy">
+            </div>
+            <div class="photo-info">
+                <h3>Шахматная доска</h3>
+                <p>Автор: Бессараб Дарья</p>
+            </div>
+        </div>
+
+        <!-- Карточка 4 -->
+        <div class="photo-card" data-full="images2/port4.JPG">
+            <div class="photo-wrapper">
+                <img src="images2/port4.JPG" alt="Цезарь-ролл" loading="lazy">
+            </div>
+            <div class="photo-info">
+                <h3>Цезарь-ролл</h3>
+                <p>Автор: Бессараб Дарья</p>
+            </div>
+        </div>
+
+        <!-- Карточка 5 -->
+        <div class="photo-card" data-full="images2/port6.JPG">
+            <div class="photo-wrapper">
+                <img src="images2/port6.JPG" alt="Грушевый напиток" loading="lazy">
+            </div>
+            <div class="photo-info">
+                <h3>Грушевый напиток</h3>
+                <p>Автор: Бессараб Дарья</p>
+            </div>
+        </div>
+
+        <!-- Карточка 6 -->
+        <div class="photo-card" data-full="images2/port8.JPG">
+            <div class="photo-wrapper">
+                <img src="images2/port8.JPG" alt="Машинка для стрижки собак" loading="lazy">
+            </div>
+            <div class="photo-info">
+                <h3>Машинка грумера</h3>
+                <p>Автор: Бессараб Дарья</p>
+            </div>
+        </div>
+
+        <!-- Карточка 7 -->
+        <div class="photo-card" data-full="images2/port2.JPG">
+            <div class="photo-wrapper">
+                <img src="images2/port2.JPG" alt="Филировочные ножницы" loading="lazy">
+            </div>
+            <div class="photo-info">
+                <h3>Ножницы шпица</h3>
+                <p>Автор: Бессараб Дарья</p>
+            </div>
+        </div>
+
+        <!-- Карточка 8 -->
+        <div class="photo-card" data-full="images2/port3.JPG">
+            <div class="photo-wrapper">
+                <img src="images2/port3.JPG" alt="Духи для собак" loading="lazy">
+            </div>
+            <div class="photo-info">
+                <h3>Собачка-печенька</h3>
+                <p>Автор: Бессараб Дарья</p>
+            </div>
+        </div>
+
+        <!-- Карточка 9 -->
+        <div class="photo-card" data-full="images2/port7.JPG">
+            <div class="photo-wrapper">
+                <img src="images2/port7.JPG" alt="Атрибуты грумера" loading="lazy">
+            </div>
+            <div class="photo-info">
+                <h3>Атрибуты грумера</h3>
+                <p>Автор: Бессараб Дарья</p>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- Полноэкранный overlay для просмотра фото -->
+    <div class="fullscreen-overlay" id="fullscreenOverlay">
+        <!-- Кнопка закрытия окна (&times; это знак крестика) -->
+        <span class="close-btn" id="closeBtn">&times;</span>
+        <!-- Сюда будет подставляться адрес большого изображения через JS -->
+        <img src="" alt="Просмотр фото" class="fullscreen-image" id="fullscreenImg">
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
